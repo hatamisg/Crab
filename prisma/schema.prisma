@@ -1,0 +1,123 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Project {
+  id              String   @id @default(cuid())
+  title           String
+  description     String
+  longDescription String
+  technologies    String   // Comma-separated technology names
+  category        String
+  images          String   // Comma-separated image URLs
+  liveUrl         String?
+  githubUrl       String?
+  featured        Boolean  @default(false)
+  createdAt       DateTime @default(now())
+  status          String   @default("planned") // completed, in-progress, planned
+  
+  @@map("projects")
+}
+
+model Skill {
+  id          String   @id @default(cuid())
+  name        String
+  category    String   // frontend, backend, tools, soft-skills
+  proficiency Int      // 1-5
+  icon        String?
+  projects    String   // Comma-separated project IDs
+  
+  @@map("skills")
+}
+
+model BlogPost {
+  id          String   @id @default(cuid())
+  title       String
+  excerpt     String
+  content     String
+  author      String
+  publishedAt DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  tags        String   // Comma-separated tags
+  featured    Boolean  @default(false)
+  readTime    Int      // in minutes
+  slug        String   @unique
+  thumbnail   String?
+  
+  @@map("blog_posts")
+}
+
+model Contact {
+  id          String   @id @default(cuid())
+  name        String
+  email       String
+  subject     String
+  message     String
+  budget      String?
+  timeline    String?
+  projectType String?
+  createdAt   DateTime @default(now())
+  status      String   @default("unread") // read, unread
+  
+  @@map("contacts")
+}
+
+model PersonalInfo {
+  id          String @id @default(cuid())
+  name        String
+  title       String
+  bio         String
+  email       String
+  phone       String?
+  location    String
+  resumeUrl   String
+  githubUrl   String?
+  linkedinUrl String?
+  twitterUrl  String?
+  instagramUrl String?
+  
+  @@map("personal_info")
+}
+
+model Experience {
+  id           String    @id @default(cuid())
+  company      String
+  position     String
+  startDate    DateTime
+  endDate      DateTime?
+  description  String
+  technologies String    // Comma-separated technology names
+  current      Boolean   @default(false)
+  
+  @@map("experiences")
+}
+
+model Education {
+  id          String   @id @default(cuid())
+  institution String
+  degree      String
+  field       String
+  startDate   DateTime
+  endDate     DateTime
+  gpa         String?
+  description String?
+  
+  @@map("education")
+}
+
+model Newsletter {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  subscribedAt DateTime @default(now())
+  active       Boolean  @default(true)
+  
+  @@map("newsletter")
+}

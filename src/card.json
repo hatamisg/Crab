@@ -1,0 +1,271 @@
+{
+  "designSystem": {
+    "colorPalette": {
+      "brand": {
+        "darkNavy": "#15192E",
+        "slate": "#617073", 
+        "lightBlue": "#7A93AC",
+        "white": "#FFFFFF",
+        "green": "#63D471"
+      },
+      "semantic": {
+        "background": "#FFFFFF",
+        "surface": "#F8F9FA",
+        "cardBackground": "#FFFFFF",
+        "text": {
+          "primary": "#15192E",
+          "secondary": "#617073",
+          "muted": "#7A93AC"
+        },
+        "accent": "#63D471",
+        "border": "#E8E9EA"
+      }
+    },
+    "typography": {
+      "cardTitle": {
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "lineHeight": "1.4",
+        "color": "#15192E",
+        "marginBottom": "12px"
+      },
+      "cardDescription": {
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "1.5",
+        "color": "#617073",
+        "marginBottom": "16px"
+      },
+      "categoryTag": {
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "color": "#7A93AC",
+        "textTransform": "uppercase",
+        "letterSpacing": "0.5px"
+      }
+    },
+    "spacing": {
+      "cardPadding": "24px",
+      "cardGap": "24px",
+      "elementSpacing": {
+        "small": "8px",
+        "medium": "16px",
+        "large": "24px"
+      }
+    },
+    "borderRadius": {
+      "card": "12px",
+      "icon": "8px",
+      "tag": "6px"
+    }
+  },
+  "elementStyling": {
+    "cards": {
+      "container": {
+        "background": "#FFFFFF",
+        "border": "1px solid #E8E9EA",
+        "borderRadius": "12px",
+        "padding": "24px",
+        "shadow": "0 2px 8px rgba(21, 25, 46, 0.08)",
+        "transition": "all 0.2s ease-in-out"
+      },
+      "states": {
+        "default": {
+          "transform": "translateY(0px)",
+          "shadow": "0 2px 8px rgba(21, 25, 46, 0.08)"
+        },
+        "hover": {
+          "transform": "translateY(-4px)",
+          "shadow": "0 8px 24px rgba(21, 25, 46, 0.15)",
+          "borderColor": "#7A93AC"
+        }
+      },
+      "layout": {
+        "display": "flex",
+        "flexDirection": "column",
+        "minHeight": "320px",
+        "justifyContent": "space-between"
+      }
+    },
+    "icons": {
+      "container": {
+        "width": "48px",
+        "height": "48px",
+        "background": "#15192E",
+        "borderRadius": "8px",
+        "display": "flex",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "marginBottom": "20px"
+      },
+      "svg": {
+        "width": "24px",
+        "height": "24px",
+        "fill": "#FFFFFF",
+        "stroke": "none"
+      },
+      "states": {
+        "hover": {
+          "container": {
+            "background": "#617073",
+            "transform": "scale(1.05)"
+          }
+        }
+      }
+    },
+    "navigation": {
+      "tabs": {
+        "container": {
+          "display": "flex",
+          "gap": "8px",
+          "marginBottom": "32px",
+          "padding": "4px",
+          "background": "#F8F9FA",
+          "borderRadius": "8px"
+        },
+        "tab": {
+          "default": {
+            "padding": "8px 16px",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#617073",
+            "background": "transparent",
+            "border": "none",
+            "cursor": "pointer",
+            "transition": "all 0.15s ease"
+          },
+          "active": {
+            "background": "#15192E",
+            "color": "#FFFFFF"
+          },
+          "hover": {
+            "background": "#7A93AC",
+            "color": "#FFFFFF"
+          }
+        }
+      }
+    },
+    "grid": {
+      "container": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(auto-fit, minmax(300px, 1fr))",
+        "gap": "24px",
+        "width": "100%"
+      },
+      "responsive": {
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": "16px"
+        },
+        "tablet": {
+          "gridTemplateColumns": "repeat(2, 1fr)",
+          "gap": "20px"
+        },
+        "desktop": {
+          "gridTemplateColumns": "repeat(auto-fit, minmax(300px, 1fr))",
+          "gap": "24px"
+        }
+      }
+    },
+    "images": {
+      "container": {
+        "width": "100%",
+        "height": "160px",
+        "borderRadius": "8px",
+        "overflow": "hidden",
+        "marginTop": "16px",
+        "background": "#F3F4F6"
+      },
+      "image": {
+        "width": "100%",
+        "height": "100%",
+        "objectFit": "cover",
+        "transition": "transform 0.3s ease"
+      },
+      "states": {
+        "hover": {
+          "image": {
+            "transform": "scale(1.05)"
+          }
+        }
+      }
+    }
+  },
+  "componentStructure": {
+    "card": {
+      "hierarchy": [
+        "card-container",
+        "icon-container",
+        "content-area",
+        "title",
+        "description",
+        "image-container"
+      ],
+      "required": ["card-container", "icon-container", "title", "description"],
+      "optional": ["image-container"]
+    }
+  },
+  "animations": {
+    "cardHover": {
+      "duration": "0.2s",
+      "easing": "ease-in-out",
+      "properties": ["transform", "box-shadow", "border-color"]
+    },
+    "iconHover": {
+      "duration": "0.15s",
+      "easing": "ease",
+      "properties": ["background-color", "transform"]
+    },
+    "imageHover": {
+      "duration": "0.3s",
+      "easing": "ease",
+      "properties": ["transform"]
+    }
+  },
+  "doNotRules": {
+    "colorApplication": [
+      "DO NOT apply card background colors to icons",
+      "DO NOT use icon background colors on card containers",
+      "DO NOT apply hover shadows to individual text elements",
+      "DO NOT use navigation tab colors on card elements"
+    ],
+    "layoutRules": [
+      "DO NOT apply card padding to icon containers",
+      "DO NOT use card border radius on images without container",
+      "DO NOT apply grid gap values as element margins"
+    ],
+    "animationRules": [
+      "DO NOT apply card hover animations to individual elements inside cards",
+      "DO NOT use different transition durations on related elements",
+      "DO NOT animate color changes without proper contrast checking"
+    ]
+  },
+  "implementationGuidelines": {
+    "cssStructure": {
+      "cardComponent": ".card-container > .icon-container + .content-area",
+      "iconPlacement": ".icon-container should be first child of .card-container",
+      "imagePosition": ".image-container should be last child of .card-container"
+    },
+    "stateManagement": {
+      "hoverStates": "Apply hover effects to parent .card-container, not individual elements",
+      "activeStates": "Use for navigation tabs only, not for cards",
+      "focusStates": "Ensure keyboard navigation with visible focus indicators"
+    },
+    "accessibilityRequirements": {
+      "colorContrast": "Minimum 4.5:1 ratio for all text",
+      "focusIndicators": "2px solid #63D471 outline with 2px offset",
+      "semanticHTML": "Use proper heading hierarchy and landmark elements"
+    }
+  },
+  "exampleCardJSON": {
+    "id": "trip-to-japan",
+    "title": "Trip to Japan in april",
+    "description": "Manus integrates comprehensive travel information to create personalized itineraries and produces a custom travel handbook tailored specifically for your Japanese adventure.",
+    "category": "Life",
+    "icon": "map",
+    "image": "japan-map-preview.jpg",
+    "technologies": [],
+    "featured": true
+  }
+}

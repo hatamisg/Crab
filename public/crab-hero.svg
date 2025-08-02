@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="320" height="320" fill="#1A1B26"/>
+  
+  <!-- Decorative Elements -->
+  <g id="decorative-elements">
+    <!-- Recycle Symbol -->
+    <path d="M40 40 L60 40 L50 60 Z" fill="#FF9E64"/>
+    <path d="M60 40 L70 60 L50 60 Z" fill="#FF9E64"/>
+    <path d="M55 45 L65 55 L45 55 Z" fill="#FF9E64"/>
+    
+    <!-- Blue Leaves -->
+    <g fill="#7DCFFF">
+      <path d="M80 60 Q85 55 90 60 Q85 65 80 60 Z"/>
+      <path d="M240 80 Q245 75 250 80 Q245 85 240 80 Z"/>
+      <path d="M200 240 Q205 235 210 240 Q205 245 200 240 Z"/>
+      <path d="M60 200 Q65 195 70 200 Q65 205 60 200 Z"/>
+    </g>
+    
+    <!-- Objects -->
+    <rect x="40" y="100" width="40" height="40" fill="#E0AF68"/> <!-- Solar Panel -->
+    <rect x="240" y="160" width="20" height="30" fill="#73DACA"/> <!-- Battery -->
+    <rect x="200" y="120" width="30" height="15" fill="#7AA2F7"/> <!-- Skateboard -->
+  </g>
+  
+  <!-- Main Crab Character -->
+  <g id="crab" transform="translate(160 160)">
+    <!-- Body -->
+    <circle cx="0" cy="0" r="40" fill="#F7768E"/>
+    
+    <!-- Eyes -->
+    <circle cx="-15" cy="-10" r="8" fill="#FFFFFF"/>
+    <circle cx="15" cy="-10" r="8" fill="#FFFFFF"/>
+    <circle cx="-15" cy="-10" r="4" fill="#000000"/>
+    <circle cx="15" cy="-10" r="4" fill="#000000"/>
+    
+    <!-- Smile -->
+    <path d="M-20 10 Q0 25 20 10" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+    
+    <!-- Claws -->
+    <path d="M-40 -20 Q-50 -30 -45 -40" stroke="#F7768E" stroke-width="10" fill="none"/>
+    <path d="M40 -20 Q50 -30 45 -40" stroke="#F7768E" stroke-width="10" fill="none"/>
+    
+    <!-- Legs -->
+    <g stroke="#F7768E" stroke-width="6">
+      <line x1="-30" y1="10" x2="-40" y2="30"/>
+      <line x1="-10" y1="20" x2="-15" y2="40"/>
+      <line x1="10" y1="20" x2="15" y2="40"/>
+      <line x1="30" y1="10" x2="40" y2="30"/>
+    </g>
+    
+    <!-- Shoes -->
+    <rect x="-20" y="35" width="10" height="5" fill="#73DACA"/>
+    <rect x="10" y="35" width="10" height="5" fill="#73DACA"/>
+  </g>
+  
+  <!-- Soccer Ball -->
+  <circle cx="160" cy="240" r="15" fill="#FFFFFF"/>
+  <path d="M150 240 L170 240 M160 230 L160 250" stroke="#000000" stroke-width="2"/>
+</svg>
